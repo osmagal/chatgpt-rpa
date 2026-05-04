@@ -1,0 +1,36 @@
+{
+  "beneficiario": {
+    "nome": "Binho Informática S/C Ltda",
+    "cnpj_cpf": null,
+    "agencia": "1234",
+    "conta": "123456-0"
+  },
+  "pagador": {
+    "nome": "DEVTOOLS.COM.BR",
+    "cnpj_cpf": "803.986.914-52",
+    "endereco": "São Paulo / SP"
+  },
+  "boleto": {
+    "codigo_barras": "3419171041900000260334195175152345678712834123456005",
+    "linha_digitavel": "34195.17515 23456.787128 34123.456005 2 10419000002603",
+    "valor": 260.35,
+    "data_vencimento": "2026-04-17",
+    "data_emissao": "2026-04-17",
+    "nosso_numero": "175/12345678-7",
+    "numero_documento": "0123"
+  },
+  "banco": {
+    "nome": "Itaú",
+    "codigo": "341"
+  },
+  "instrucoes": {
+    "multa": "2% após o vencimento",
+    "juros": null,
+    "desconto": null,
+    "mensagens": [
+      "Receber até 10 dias após o vencimento",
+      "Em caso de dúvidas entre em contato via ...",
+      "Emitido via Devtools.com.br"
+    ]
+  }
+}
